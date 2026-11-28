@@ -19,7 +19,7 @@ const store = {
    Bangla is keyed by the English text itself, so pages need no extra markup.
    A "unit" is a run of text, or a whole element when it mixes text with inline tags
    (strong, span, a...) so the Bangla word order can differ from the English. */
-const I18N_VERSION = "v7-20261128";
+const I18N_VERSION = "v8-20261129";
 let lang = "en";
 let dict = null;
 let originals = null;
@@ -456,98 +456,299 @@ lightbox?.addEventListener("close", () => {
   lastTrigger?.focus();
 });
 
-/* ---------- Showcase: categories, best designs first, browse with arrows ---------- */
-const showcaseGrid = $(".showcase-grid");
-if (showcaseGrid) {
-  const FIRST = 6; // designs shown before "Show all designs"; the order is set in the admin
-  const items = $$(".showcase", showcaseGrid);
-  // the category is the first part of the small line, e.g. "Logo Design · Photography" → "Logo Design"
-  items.forEach((item) => { item.dataset.cat = ($("small", item)?.textContent || "").split("·")[0].trim() || "Other"; });
-  const count = (cat) => items.filter((item) => item.dataset.cat === cat).length;
-  const cats = [...new Set(items.map((item) => item.dataset.cat))].sort((a, b) => count(b) - count(a));
-  const digits = (n) => (lang === "bn" ? String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]) : String(n));
-  let current = "all";
-  let expanded = false;
-  const bar = document.createElement("div");
-  bar.className = "showcase-filter";
-  bar.setAttribute("role", "group");
-  bar.setAttribute("translate", "no"); // drawn here in either language, so the page translator skips it
-  const moreWrap = document.createElement("div");
-  moreWrap.className = "showcase-more";
-  moreWrap.setAttribute("translate", "no");
-  const more = document.createElement("button");
-  more.type = "button";
-  more.className = "btn btn-outline";
-  moreWrap.append(more);
-  const shown = () => (current === "all" ? items : items.filter((item) => item.dataset.cat === current));
-  const draw = () => {
-    const list = shown();
-    items.forEach((item) => { item.hidden = !list.includes(item) || (!expanded && list.indexOf(item) >= FIRST); });
-    bar.setAttribute("aria-label", t("Design categories"));
-    bar.replaceChildren(...[["all", t("All"), items.length], ...cats.map((cat) => [cat, t(cat), count(cat)])].map(([key, label, n]) => {
-      const chip = document.createElement("button");
-      chip.type = "button";
-      chip.className = "showcase-chip";
-      chip.setAttribute("aria-pressed", String(key === current));
-      const num = document.createElement("span");
-      num.textContent = digits(n);
-      chip.append(label, num);
-      chip.addEventListener("click", () => { current = key; expanded = false; draw(); });
-      return chip;
-    }));
-    moreWrap.hidden = list.length <= FIRST;
-    more.textContent = expanded ? t("Show fewer") : `${t("Show all designs")} (${digits(list.length)})`;
-  };
-  more.addEventListener("click", () => {
-    expanded = !expanded;
-    draw();
-    if (!expanded) showcaseGrid.closest("section")?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
-  });
-  if (cats.length > 1) showcaseGrid.before(bar);
-  showcaseGrid.after(moreWrap);
-  draw();
-  langListeners.push(draw);
+/* ---------- Work: one slider row per category from data/works.json, and a popup with every work ----------
+   Rows show thumbnails only; full-size images load inside the popup. Links: #work/<category> and
+   #work/<category>/<work>. If the data file is missing or broken, the whole section hides. */
+const workRows = $("#workRows");
+if (workRows) {
+  const section = workRows.closest("section");
+  const smooth = reduceMotion ? "auto" : "smooth";
+  const num = (n) => (lang === "bn" ? String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]) : String(n));
+  const make = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const arrowIcon = (d) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"); s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true"); s.innerHTML = `<path d="${d}"/>`; return s; };
+  const PREV = "M15 6l-6 6 6 6", NEXT = "M9 6l6 6-6 6";
+  let data = null;
 
-  // in the full-size view: ‹ › buttons, arrow keys and swipes go through the designs that are showing
-  const nav = (dir, label, icon) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "lightbox-nav lightbox-" + dir;
-    button.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icon}"/></svg>`;
-    button.hidden = true;
-    lightbox?.append(button);
-    return button;
+  // featured works first (by order), then the rest, newest first
+  const worksOf = (slug) => data.works.filter((w) => w.category === slug).sort((a, b) =>
+    (b.featured === true) - (a.featured === true)
+    || (a.featured ? 0 : String(b.date || "").localeCompare(String(a.date || "")))
+    || (Number(a.order) || 0) - (Number(b.order) || 0));
+  const categoryOf = (slug) => data.categories.find((c) => c.slug === slug);
+  const showsResults = (cat) => cat.type === "case_study" || cat.type === "campaign";
+  const seeAll = (n) => `${t("See all")} ${num(n)} →`;
+
+  const workCard = (w, cat) => {
+    const card = make("button", "card work-card");
+    card.type = "button";
+    card.dataset.work = w.slug;
+    const thumb = make("span", "work-thumb");
+    const img = make("img");
+    img.src = w.thumb || w.cover;
+    img.alt = "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    thumb.append(img);
+    if (w.concept) thumb.append(make("span", "work-concept", t("Concept")));
+    const body = make("span", "work-card-body");
+    body.append(make("span", "work-card-title", w.title));
+    if (w.short) body.append(make("span", "work-card-short", w.short));
+    if (showsResults(cat) && w.results?.length) {
+      const res = make("span", "work-card-results");
+      w.results.slice(0, 2).forEach((r) => { const x = make("span"); x.append(make("strong", "", r.value), " " + r.label); res.append(x); });
+      body.append(res);
+    }
+    card.append(thumb, body);
+    card.addEventListener("click", () => openWork(cat.slug, w.slug, card));
+    return card;
   };
-  const prev = nav("prev", "Previous design", "M15 6l-6 6 6 6");
-  const next = nav("next", "Next design", "M9 6l6 6-6 6");
-  const step = (d) => {
-    const list = items.filter((item) => !item.hidden);
-    const i = list.indexOf(lastTrigger);
-    if (i < 0 || list.length < 2) return;
-    showInLightbox(list[(i + d + list.length) % list.length]);
+
+  /* rows */
+  const drawRows = () => {
+    workRows.replaceChildren(...[...data.categories].sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0)).flatMap((cat) => {
+      const works = worksOf(cat.slug);
+      if (!works.length) return [];
+      const row = make("div", "work-row");
+      row.dataset.category = cat.slug;
+      const head = make("div", "work-row-head");
+      head.append(make("h3", "", t(cat.name)), make("span", "work-count", num(works.length)));
+      const slider = make("div", "work-slider");
+      const track = make("div", "work-track");
+      track.tabIndex = 0;
+      track.setAttribute("role", "region");
+      track.setAttribute("aria-label", t(cat.name));
+      track.append(...works.map((w) => workCard(w, cat)));
+      const allCard = make("button", "card work-card work-card-all", seeAll(works.length));
+      allCard.type = "button";
+      allCard.addEventListener("click", () => openCategory(cat.slug, allCard));
+      track.append(allCard);
+      const arrow = (dir) => {
+        const b = make("button", "work-arrow work-arrow-" + dir);
+        b.type = "button";
+        b.setAttribute("aria-label", t(dir === "prev" ? "Previous works" : "Next works"));
+        b.append(arrowIcon(dir === "prev" ? PREV : NEXT));
+        b.addEventListener("click", () => {
+          const card = track.querySelector(".work-card");
+          const step = card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || "0");
+          track.scrollBy({ left: dir === "prev" ? -step : step, behavior: smooth });
+        });
+        return b;
+      };
+      const prev = arrow("prev"), next = arrow("next");
+      // the arrows follow the real scroll position (clicks, trackpad, keyboard, resize)
+      const update = () => {
+        const max = track.scrollWidth - track.clientWidth;
+        prev.classList.toggle("is-shown", track.scrollLeft > 2);
+        next.classList.toggle("is-shown", track.scrollLeft < max - 2);
+      };
+      let queued = false;
+      track.addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; update(); }); } }, { passive: true });
+      row.update = update;
+      slider.append(prev, track, next);
+      const more = make("button", "btn btn-outline btn-sm work-see-all", seeAll(works.length));
+      more.type = "button";
+      more.addEventListener("click", () => openCategory(cat.slug, more));
+      row.append(head, slider, more);
+      return [row];
+    }));
+    requestAnimationFrame(() => $$(".work-row", workRows).forEach((row) => row.update()));
   };
-  const browsing = () => lightbox?.open && items.includes(lastTrigger);
-  lightboxListeners.push((trigger) => {
-    const on = items.includes(trigger) && items.filter((item) => !item.hidden).length > 1;
-    prev.hidden = next.hidden = !on;
-    prev.setAttribute("aria-label", t("Previous design"));
-    next.setAttribute("aria-label", t("Next design"));
+  window.addEventListener("resize", () => $$(".work-row", workRows).forEach((row) => row.update()));
+
+  /* popup */
+  const popup = make("dialog", "work-popup");
+  popup.setAttribute("translate", "no");
+  popup.setAttribute("aria-labelledby", "workPopupTitle");
+  const popHead = make("div", "work-popup-head");
+  const backLink = make("button", "work-back");
+  backLink.type = "button";
+  const popTitle = make("h2", "work-popup-title");
+  popTitle.id = "workPopupTitle";
+  const closeBtn = make("button", "lightbox-close");
+  closeBtn.type = "button";
+  closeBtn.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>';
+  popHead.append(backLink, popTitle, closeBtn);
+  const popBody = make("div", "work-popup-body");
+  popup.append(popHead, popBody);
+  document.body.append(popup);
+  let view = null; // { category, work, filter }
+  let opener = null;
+
+  const formatDate = (d) => {
+    const m = /^(\d{4})-(\d{2})/.exec(d || "");
+    if (!m) return d || "";
+    return new Date(Number(m[1]), Number(m[2]) - 1, 1).toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", { month: "long", year: "numeric" });
+  };
+
+  const drawGrid = (cat) => {
+    const works = worksOf(cat.slug);
+    const counts = { all: works.length, client: works.filter((w) => !w.concept).length, concept: works.filter((w) => w.concept).length };
+    const filter = view.filter || "all";
+    const chips = make("div", "work-filter");
+    chips.setAttribute("role", "group");
+    chips.setAttribute("aria-label", t("Filter works"));
+    [["all", "All"], ["client", "Client work"], ["concept", "Concept"]].forEach(([key, label]) => {
+      const chip = make("button", "work-chip");
+      chip.type = "button";
+      chip.setAttribute("aria-pressed", String(key === filter));
+      chip.disabled = !counts[key];
+      chip.append(t(label), make("span", "", num(counts[key])));
+      chip.addEventListener("click", () => { view.filter = key; render(); });
+      chips.append(chip);
+    });
+    const shown = works.filter((w) => filter === "all" || (filter === "concept" ? w.concept : !w.concept));
+    const grid = make("div", "work-grid");
+    grid.append(...shown.map((w) => workCard(w, cat)));
+    popBody.replaceChildren(chips, grid);
+  };
+
+  const drawWork = (cat, w) => {
+    const wrap = make("div", "work-detail");
+    // images: swipe on phones, arrows + thumbnails on bigger screens
+    const gallery = make("div", "work-gallery");
+    const strip = make("div", "work-strip");
+    const images = w.images?.length ? w.images : [{ src: w.cover, thumb: w.thumb, alt: w.title }];
+    images.forEach((im, i) => {
+      const fig = make("figure", "work-slide");
+      const img = make("img");
+      img.src = im.src;
+      img.alt = im.alt || w.title;
+      img.decoding = "async";
+      if (i) img.loading = "lazy";
+      fig.append(img);
+      strip.append(fig);
+    });
+    const stage = make("div", "work-stage");
+    stage.append(strip);
+    gallery.append(stage);
+    if (images.length > 1) {
+      const go = (d) => strip.scrollBy({ left: d * strip.clientWidth, behavior: smooth });
+      const prev = make("button", "work-arrow work-arrow-prev is-shown"), next = make("button", "work-arrow work-arrow-next is-shown");
+      [[prev, -1, "Previous image", PREV], [next, 1, "Next image", NEXT]].forEach(([b, d, label, icon]) => { b.type = "button"; b.setAttribute("aria-label", t(label)); b.append(arrowIcon(icon)); b.addEventListener("click", () => go(d)); });
+      const thumbs = make("div", "work-thumbs");
+      images.forEach((im, i) => {
+        const b = make("button", "work-thumb-btn");
+        b.type = "button";
+        b.setAttribute("aria-label", `${t("Image")} ${num(i + 1)} / ${num(images.length)}`);
+        const ti = make("img");
+        ti.src = im.thumb || im.src;
+        ti.alt = "";
+        ti.loading = "lazy";
+        b.append(ti);
+        b.addEventListener("click", () => strip.scrollTo({ left: i * strip.clientWidth, behavior: smooth }));
+        thumbs.append(b);
+      });
+      const mark = () => { const i = Math.round(strip.scrollLeft / Math.max(1, strip.clientWidth)); [...thumbs.children].forEach((b, k) => b.setAttribute("aria-current", String(k === i))); };
+      strip.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+      stage.append(prev, next);
+      gallery.append(thumbs);
+      requestAnimationFrame(mark);
+    }
+    const info = make("div", "work-info");
+    info.append(make("h3", "work-title", w.title));
+    const meta = make("p", "work-meta");
+    if (w.concept) meta.append(make("span", "work-concept", t("Concept")));
+    else if (w.client) meta.append(make("span", "work-client", w.client));
+    meta.append(make("span", "", t(cat.name)));
+    if (w.date) meta.append(make("span", "", formatDate(w.date)));
+    info.append(meta);
+    if (w.short) info.append(make("p", "work-short", w.short));
+    if (showsResults(cat) && w.results?.length) {
+      const res = make("div", "work-results");
+      w.results.forEach((r) => { const x = make("div"); x.append(make("strong", "", r.value), make("span", "", r.label)); res.append(x); });
+      info.append(res);
+    }
+    [["What I did", w.details], ["How I did it", w.process]].forEach(([label, text]) => {
+      if (!text) return;
+      info.append(make("h4", "", t(label)), make("p", "", text));
+    });
+    if (w.tools?.length) { const tags = make("div", "work-tools"); w.tools.forEach((x) => tags.append(make("span", "", x))); info.append(tags); }
+    const links = make("div", "work-links");
+    if (w.video) { const a = make("a", "btn btn-outline btn-sm", t("Watch the video")); a.href = w.video; a.target = "_blank"; a.rel = "noreferrer"; links.append(a); }
+    if (w.link) { const a = make("a", "btn btn-outline btn-sm", t("Open the link")); a.href = w.link; a.target = "_blank"; a.rel = "noreferrer"; links.append(a); }
+    if (links.children.length) info.append(links);
+    wrap.append(gallery, info);
+    popBody.replaceChildren(wrap);
+  };
+
+  const render = () => {
+    const cat = view && categoryOf(view.category);
+    const work = cat && view.work && data.works.find((w) => w.slug === view.work && w.category === cat.slug);
+    if (!cat) return;
+    popTitle.textContent = `${t(cat.name)} · ${num(worksOf(cat.slug).length)}`;
+    backLink.hidden = !work;
+    backLink.textContent = `← ${t("All")} ${t(cat.name)}`;
+    closeBtn.setAttribute("aria-label", t("Close"));
+    popup.classList.toggle("is-detail", Boolean(work));
+    if (work) drawWork(cat, work); else drawGrid(cat);
+    popBody.scrollTop = 0;
+  };
+
+  // history: every step inside the popup is one entry, so Back steps out of it
+  const depth = () => history.state?.workDepth || 0;
+  const push = (hash) => history.pushState({ workDepth: depth() + 1 }, "", hash);
+  const show = () => {
+    if (!popup.open) { popup.showModal(); root.classList.add("work-open"); }
+  };
+  const hide = () => {
+    if (!popup.open) return;
+    const done = () => { popup.classList.remove("is-closing"); popup.close(); };
+    if (reduceMotion) done(); else { popup.classList.add("is-closing"); setTimeout(done, 180); }
+  };
+  popup.addEventListener("close", () => {
+    root.classList.remove("work-open");
+    view = null;
+    // closed some other way (the browser can force-close after repeated Esc): drop the stale address
+    if (/^#work\//.test(location.hash)) history.replaceState(null, "", location.pathname + location.search);
+    if (opener?.isConnected) opener.focus();
+    else if (opener?.dataset.work) workRows.querySelector(`[data-work="${opener.dataset.work}"]`)?.focus();
+    opener = null;
   });
-  prev.addEventListener("click", () => step(-1));
-  next.addEventListener("click", () => step(1));
-  document.addEventListener("keydown", (event) => {
-    if (!browsing()) return;
-    if (event.key === "ArrowLeft") step(-1);
-    if (event.key === "ArrowRight") step(1);
-  });
-  let touchX = null;
-  lightboxImage?.addEventListener("touchstart", (event) => { touchX = event.touches[0].clientX; }, { passive: true });
-  lightboxImage?.addEventListener("touchend", (event) => {
-    if (touchX === null || !browsing()) return;
-    const dx = event.changedTouches[0].clientX - touchX;
-    touchX = null;
-    if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
-  });
+  const openCategory = (slug, from) => { opener = opener || from; view = { category: slug, work: null, filter: "all" }; push(`#work/${slug}`); show(); render(); };
+  const openWork = (slug, work, from) => {
+    if (!popup.open) opener = from;
+    view = { category: slug, work, filter: view?.filter || "all" };
+    push(`#work/${slug}/${work}`);
+    show();
+    render();
+  };
+  const close = () => {
+    const d = depth();
+    if (d > 0) history.go(-d);
+    else { history.replaceState(null, "", location.pathname + location.search); hide(); }
+  };
+  const stepBack = () => {
+    if (!view?.work) return close();
+    if (depth() > 1) history.back();
+    else { history.replaceState({ workDepth: depth() }, "", `#work/${view.category}`); view.work = null; render(); }
+  };
+  backLink.addEventListener("click", stepBack);
+  closeBtn.addEventListener("click", close);
+  popup.addEventListener("cancel", (event) => { event.preventDefault(); stepBack(); });
+  popup.addEventListener("click", (event) => { if (event.target === popup) close(); });
+
+  // the address decides what is open (direct links, Back and Forward)
+  const route = () => {
+    const m = /^#work\/([a-z0-9-]+)(?:\/([a-z0-9-]+))?$/.exec(location.hash);
+    if (!m || !categoryOf(m[1])) { hide(); return; }
+    view = { category: m[1], work: m[2] || null, filter: view?.filter || "all" };
+    show();
+    render();
+  };
+  window.addEventListener("popstate", route);
+
+  fetch(new URL("data/works.json", import.meta.url))
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((json) => {
+      if (!Array.isArray(json?.categories) || !Array.isArray(json?.works)) throw new Error("bad data");
+      data = json;
+      drawRows();
+      if (!workRows.children.length) throw new Error("no works");
+      section.hidden = false;
+      route();
+      langListeners.push(() => { drawRows(); if (popup.open) render(); });
+    })
+    .catch(() => { section.hidden = true; });
 }
 
 document.addEventListener("keydown", (event) => {

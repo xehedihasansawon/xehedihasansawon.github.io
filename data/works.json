@@ -1,0 +1,492 @@
+{
+  "categories": [
+    {
+      "slug": "logo-branding",
+      "name": "Logo & Branding",
+      "type": "gallery",
+      "order": 1
+    },
+    {
+      "slug": "flyer-poster",
+      "name": "Flyer & Poster",
+      "type": "gallery",
+      "order": 2
+    },
+    {
+      "slug": "jersey",
+      "name": "Jersey",
+      "type": "gallery",
+      "order": 3
+    }
+  ],
+  "works": [
+    {
+      "slug": "maaz-studio",
+      "category": "logo-branding",
+      "title": "MAAZ STUDIO",
+      "client": "",
+      "concept": false,
+      "short": "Logo for my own studio: a sharp red wordmark where the M is cut by a bold diagonal stroke, built for speed and confidence.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-maaz-studio.webp",
+      "thumb": "assets/work/showcase-maaz-studio-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-maaz-studio.webp",
+          "thumb": "assets/work/showcase-maaz-studio-sm.webp",
+          "alt": "MAAZ STUDIO design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "nine-investigation",
+      "category": "logo-branding",
+      "title": "Nine Investigation",
+      "client": "",
+      "concept": false,
+      "short": "Bold italic lettering for an investigation agency, with a magnifying glass replacing the I.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 2,
+      "cover": "assets/work/showcase-nine-investigation.webp",
+      "thumb": "assets/work/showcase-nine-investigation-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-nine-investigation.webp",
+          "thumb": "assets/work/showcase-nine-investigation-sm.webp",
+          "alt": "Nine Investigation design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "honu",
+      "category": "logo-branding",
+      "title": "Honu",
+      "client": "",
+      "concept": false,
+      "short": "A friendly minimal wordmark where the O turns into a smiling character.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 3,
+      "cover": "assets/work/showcase-honu.webp",
+      "thumb": "assets/work/showcase-honu-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-honu.webp",
+          "thumb": "assets/work/showcase-honu-sm.webp",
+          "alt": "Honu design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "mhs-personal-logo",
+      "category": "logo-branding",
+      "title": "Mhs. Personal Logo",
+      "client": "",
+      "concept": false,
+      "short": "My own signature logo: a bold red script \"Mhs.\" with a brush stroke underneath, used across my portfolio and work.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 4,
+      "cover": "assets/work/showcase-mhs-personal-logo.webp",
+      "thumb": "assets/work/showcase-mhs-personal-logo-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-mhs-personal-logo.webp",
+          "thumb": "assets/work/showcase-mhs-personal-logo-sm.webp",
+          "alt": "Mhs. Personal Logo design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "haddi-food",
+      "category": "logo-branding",
+      "title": "HADDI Food",
+      "client": "",
+      "concept": false,
+      "short": "Logo for a food brand: a speeding burger on wheels above bold italic lettering, made for fast delivery.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 5,
+      "cover": "assets/work/showcase-haddi-food.webp",
+      "thumb": "assets/work/showcase-haddi-food-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-haddi-food.webp",
+          "thumb": "assets/work/showcase-haddi-food-sm.webp",
+          "alt": "HADDI Food design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "miuw",
+      "category": "logo-branding",
+      "title": "MIUW",
+      "client": "",
+      "concept": false,
+      "short": "Playful bubble-letter logo with cat ears and whiskers for MIUW. I also built their ERP system.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 6,
+      "cover": "assets/work/showcase-miuw.webp",
+      "thumb": "assets/work/showcase-miuw-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-miuw.webp",
+          "thumb": "assets/work/showcase-miuw-sm.webp",
+          "alt": "MIUW design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "flummox7-puzzle",
+      "category": "logo-branding",
+      "title": "Flummox7 Puzzle",
+      "client": "",
+      "concept": false,
+      "short": "Logo for a puzzle brand: a geometric triangle that hides a playful face.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 7,
+      "cover": "assets/work/showcase-flummox7-puzzle.webp",
+      "thumb": "assets/work/showcase-flummox7-puzzle-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-flummox7-puzzle.webp",
+          "thumb": "assets/work/showcase-flummox7-puzzle-sm.webp",
+          "alt": "Flummox7 Puzzle design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "consonant",
+      "category": "logo-branding",
+      "title": "Consonant",
+      "client": "",
+      "concept": false,
+      "short": "A clean wordmark where the O becomes a green light bulb, for an idea-driven brand.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 8,
+      "cover": "assets/work/showcase-consonant.webp",
+      "thumb": "assets/work/showcase-consonant-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-consonant.webp",
+          "thumb": "assets/work/showcase-consonant-sm.webp",
+          "alt": "Consonant design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "brisbane-roofing",
+      "category": "logo-branding",
+      "title": "Brisbane Roofing",
+      "client": "",
+      "concept": false,
+      "short": "Logo for a roofing company in Brisbane, built around the outline of the city’s famous bridge.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 9,
+      "cover": "assets/work/showcase-brisbane-roofing.webp",
+      "thumb": "assets/work/showcase-brisbane-roofing-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-brisbane-roofing.webp",
+          "thumb": "assets/work/showcase-brisbane-roofing-sm.webp",
+          "alt": "Brisbane Roofing design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "ssfc-2025-season-3",
+      "category": "logo-branding",
+      "title": "SSFC 2025 · Season 3",
+      "client": "",
+      "concept": false,
+      "short": "Season 3 logo for the Shaheen School Football Championship: a golden trophy with the tournament name around it.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 10,
+      "cover": "assets/work/showcase-ssfc-2025-season-3.webp",
+      "thumb": "assets/work/showcase-ssfc-2025-season-3-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-ssfc-2025-season-3.webp",
+          "thumb": "assets/work/showcase-ssfc-2025-season-3-sm.webp",
+          "alt": "SSFC 2025 · Season 3 design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "md-engines",
+      "category": "logo-branding",
+      "title": "MD Engines",
+      "client": "Freelancer.com contest",
+      "concept": false,
+      "short": "Winning logo of a Freelancer.com contest, chosen 1st out of 3,200 entries: an engine with gears in orange and blue.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 11,
+      "cover": "assets/work/showcase-md-engines.webp",
+      "thumb": "assets/work/showcase-md-engines-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-md-engines.webp",
+          "thumb": "assets/work/showcase-md-engines-sm.webp",
+          "alt": "MD Engines design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "phone-box-tangail",
+      "category": "logo-branding",
+      "title": "Phone Box Tangail",
+      "client": "",
+      "concept": false,
+      "short": "Logo for a mobile phone shop in Tangail: a phone outline with a green tick for trusted, checked phones.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 12,
+      "cover": "assets/work/showcase-phone-box-tangail.webp",
+      "thumb": "assets/work/showcase-phone-box-tangail-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-phone-box-tangail.webp",
+          "thumb": "assets/work/showcase-phone-box-tangail-sm.webp",
+          "alt": "Phone Box Tangail design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "hmgrafix",
+      "category": "logo-branding",
+      "title": "HMGrafiX",
+      "client": "",
+      "concept": false,
+      "short": "Logo for my graphic design page: bold sport-style lettering over a giant X, in teal, orange and black.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 13,
+      "cover": "assets/work/showcase-hmgrafix.webp",
+      "thumb": "assets/work/showcase-hmgrafix-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-hmgrafix.webp",
+          "thumb": "assets/work/showcase-hmgrafix-sm.webp",
+          "alt": "HMGrafiX design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "alfa-creation",
+      "category": "logo-branding",
+      "title": "ALFA CREATION",
+      "client": "",
+      "concept": false,
+      "short": "Logo for ALFA CREATION, a photography page. A camera and the AC initials built into one simple mark.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 14,
+      "cover": "assets/work/showcase-alfa-creation.webp",
+      "thumb": "assets/work/showcase-alfa-creation-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-alfa-creation.webp",
+          "thumb": "assets/work/showcase-alfa-creation-sm.webp",
+          "alt": "ALFA CREATION design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "sports-kit",
+      "category": "jersey",
+      "title": "Custom Sports Kit",
+      "client": "",
+      "concept": true,
+      "short": "A football kit concept with clear team identity, strong contrast and a front-and-back presentation.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-sports-kit.webp",
+      "thumb": "assets/work/showcase-sports-kit.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-sports-kit.webp",
+          "thumb": "assets/work/showcase-sports-kit.webp",
+          "alt": "Custom Sports Kit design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "kings-kitchen",
+      "category": "flyer-poster",
+      "title": "King’s Kitchen",
+      "client": "",
+      "concept": false,
+      "short": "A restaurant menu built around clear food presentation and readable hierarchy.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-kings-kitchen.webp",
+      "thumb": "assets/work/showcase-kings-kitchen.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-kings-kitchen.webp",
+          "thumb": "assets/work/showcase-kings-kitchen.webp",
+          "alt": "King's Kitchen design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "long-lounge",
+      "category": "flyer-poster",
+      "title": "Long Lounge",
+      "client": "",
+      "concept": false,
+      "short": "A hospitality promo that gets the offer across quickly, polished and social-media ready.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 2,
+      "cover": "assets/work/showcase-long-lounge.webp",
+      "thumb": "assets/work/showcase-long-lounge.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-long-lounge.webp",
+          "thumb": "assets/work/showcase-long-lounge.webp",
+          "alt": "Long Lounge design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "cp-five-star",
+      "category": "flyer-poster",
+      "title": "CP Five Star",
+      "client": "",
+      "concept": false,
+      "short": "A food promo that combines product focus, a visible offer and compact ad hierarchy.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 3,
+      "cover": "assets/work/showcase-cp-five-star.webp",
+      "thumb": "assets/work/showcase-cp-five-star.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-cp-five-star.webp",
+          "thumb": "assets/work/showcase-cp-five-star.webp",
+          "alt": "CP Five Star design"
+        }
+      ],
+      "results": []
+    }
+  ]
+}
