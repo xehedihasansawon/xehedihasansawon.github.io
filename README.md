@@ -22,7 +22,7 @@ GitHub Pages serves the `main` branch as it is, so a push to `main` goes live in
 ## Code
 
 - `styles.css`: the only stylesheet, shared by every page. Colours and fonts are CSS variables at the top.
-- `main.js`: the only script: language and theme buttons, mobile menu, active nav link, scroll motion, image lightbox, the showcase categories, copy email, the inquiry form and the calls to the backend.
+- `main.js`: the only script: language and theme buttons, mobile menu, active nav link, scroll motion, image lightbox, the work rows and popup, copy email, the inquiry form and the calls to the backend.
 - Every page carries the same header, footer and icon set. If you change one, change it on all pages.
 - Intro loader: the `#loader` block at the top of every page, with the logo drawn in three parts (letters, dot, brush underline). The animation is in the "Intro loader" part of `styles.css`. It plays on every page load and refresh, it is skipped for visitors who turn on reduced motion, and it always ends by itself.
 
@@ -36,6 +36,14 @@ GitHub Pages serves the `main` branch as it is, so a push to `main` goes live in
 - Social share previews (Facebook, LinkedIn, WhatsApp), 1200 × 630 JPG: `assets/og-image.jpg` for the homepage and `assets/work/*-og.jpg` for each case study. Use JPG here, not WebP, because LinkedIn and some WhatsApp versions do not show WebP previews.
 
 Use WebP for photos and artwork. About 1400–2000 px wide is enough for the site.
+
+## Work section (data/works.json)
+
+The "Selected graphics" section on the homepage is built by `main.js` from `data/works.json`: one slider row per category (in `order`), featured works first, then newest, then `order`. "See all" opens a popup with every work of the category; a card opens its details there. Links look like `#work/<category>` and `#work/<category>/<work>`. Empty fields are not shown. If the file is missing or broken, the section hides.
+
+- Shape: `categories` (`slug`, `name`, `type` = gallery / case_study / campaign, `order`) and `works` (`slug`, `category`, `title`, `client`, `concept`, `short`, `details`, `process`, `tools`, `date` as YYYY-MM, `video`, `link`, `featured`, `order`, `cover`, `thumb`, `images`, `results`). Results show only for case_study and campaign categories.
+- The admin's "Add a design" edits this file (add, move, edit, remove).
+- Pages for Google: `node scripts/build-work-pages.mjs` writes `work/<category>/index.html` and `work/<category>/<work>/index.html` (header and footer from `404.html`) and the work entries in `sitemap.xml`. The GitHub Actions workflow `.github/workflows/work-pages.yml` runs it on every change to `data/works.json` and commits the result. Don't edit `work/` by hand.
 
 ## Fonts
 
