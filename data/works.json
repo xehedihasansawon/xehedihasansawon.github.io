@@ -668,6 +668,110 @@
         }
       ],
       "results": []
+    },
+    {
+      "slug": "poisa-finance-app",
+      "category": "ui-ux-design",
+      "title": "Poisa Finance App",
+      "client": "",
+      "concept": true,
+      "short": "A personal finance app: send money, pay bills and see where every taka goes.",
+      "details": "Two screens on a dark purple theme: a home with the balance card, quick actions and recent activity, and a spending screen with a monthly chart, categories and the budget left.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-poisa-finance-app.webp",
+      "thumb": "assets/work/showcase-poisa-finance-app-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-poisa-finance-app.webp",
+          "thumb": "assets/work/showcase-poisa-finance-app-sm.webp",
+          "alt": "Poisa Finance App design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "doctorly-health-app",
+      "category": "ui-ux-design",
+      "title": "Doctorly Health App",
+      "client": "",
+      "concept": true,
+      "short": "A doctor appointment app: find a doctor near you and book without waiting in line.",
+      "details": "A home with the next appointment, specialties and top doctors, and a doctor’s page where you pick a day and a time and book, in calm teal and white.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 2,
+      "cover": "assets/work/showcase-doctorly-health-app.webp",
+      "thumb": "assets/work/showcase-doctorly-health-app-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-doctorly-health-app.webp",
+          "thumb": "assets/work/showcase-doctorly-health-app-sm.webp",
+          "alt": "Doctorly Health App design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "khabar-food-delivery-app",
+      "category": "ui-ux-design",
+      "title": "Khabar Food Delivery App",
+      "client": "",
+      "concept": true,
+      "short": "A food delivery app for Bangladesh: order from local restaurants in a few taps.",
+      "details": "A home with search, food types and a free-delivery offer, and a dish page with sizes, add-ons and the price on the cart button, in warm orange.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 3,
+      "cover": "assets/work/showcase-khabar-food-delivery-app.webp",
+      "thumb": "assets/work/showcase-khabar-food-delivery-app-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-khabar-food-delivery-app.webp",
+          "thumb": "assets/work/showcase-khabar-food-delivery-app-sm.webp",
+          "alt": "Khabar Food Delivery App design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "maaz-erp-mobile-app",
+      "category": "ui-ux-design",
+      "title": "MAAZ ERP Mobile App",
+      "client": "",
+      "concept": true,
+      "short": "Run a business from a phone: projects, clients, invoices and the team in one place.",
+      "details": "A dashboard with revenue, projects, leads and pending payments, and an invoice screen with the bill, the advance paid and payment by bKash, Nagad, bank or cash, in MAAZ STUDIO’s black and red.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 4,
+      "cover": "assets/work/showcase-maaz-erp-mobile-app.webp",
+      "thumb": "assets/work/showcase-maaz-erp-mobile-app-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-maaz-erp-mobile-app.webp",
+          "thumb": "assets/work/showcase-maaz-erp-mobile-app-sm.webp",
+          "alt": "MAAZ ERP Mobile App design"
+        }
+      ],
+      "results": []
     }
   ]
 }
