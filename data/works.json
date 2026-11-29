@@ -29,18 +29,18 @@
       "description": "Sports kits for teams and clubs"
     },
     {
-      "slug": "ui-ux-design",
-      "name": "UI/UX Design",
-      "type": "gallery",
-      "order": 5,
-      "description": "Mobile app and web interface designs"
-    },
-    {
       "slug": "brand-management",
       "name": "Brand Management",
       "type": "case_study",
-      "order": 6,
+      "order": 5,
       "description": "Daily content, memes and growth for a brand page"
+    },
+    {
+      "slug": "ui-ux-design",
+      "name": "UI/UX Design",
+      "type": "gallery",
+      "order": 6,
+      "description": "Mobile app and web interface designs"
     },
     {
       "slug": "ads-boosting",
