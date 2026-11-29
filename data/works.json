@@ -22,18 +22,18 @@
       "description": "Post sets that keep a page consistent"
     },
     {
-      "slug": "jersey",
-      "name": "Jersey Design",
-      "type": "gallery",
-      "order": 4,
-      "description": "Sports kits for teams and clubs"
-    },
-    {
       "slug": "brand-management",
       "name": "Brand Management",
       "type": "case_study",
-      "order": 5,
+      "order": 4,
       "description": "Daily content, memes and growth for a brand page"
+    },
+    {
+      "slug": "jersey",
+      "name": "Jersey Design",
+      "type": "gallery",
+      "order": 5,
+      "description": "Sports kits for teams and clubs"
     },
     {
       "slug": "ui-ux-design",
