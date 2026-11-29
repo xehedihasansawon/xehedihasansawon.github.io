@@ -735,7 +735,8 @@ if (workRows) {
   };
   window.addEventListener("popstate", route);
 
-  fetch(new URL("data/works.json", import.meta.url))
+  // ask the server every time (it answers "not changed" when nothing is new), so a work added in the admin shows at once
+  fetch(new URL("data/works.json", import.meta.url), { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
     .then((json) => {
       if (!Array.isArray(json?.categories) || !Array.isArray(json?.works)) throw new Error("bad data");
