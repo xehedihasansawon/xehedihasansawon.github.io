@@ -442,6 +442,110 @@
       "results": []
     },
     {
+      "slug": "noor-fashion-house-eid-offer",
+      "category": "flyer-poster",
+      "title": "Noor Fashion House Eid Offer",
+      "client": "",
+      "concept": true,
+      "short": "An Eid collection poster for a clothing shop, with the 40% offer in a gold ticket.",
+      "details": "A festive sale poster: a gold arch, hanging lanterns and a crescent moon on deep green, with the offer, the product list and the shop’s address kept easy to read.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-noor-fashion-house-eid-offer.webp",
+      "thumb": "assets/work/showcase-noor-fashion-house-eid-offer-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-noor-fashion-house-eid-offer.webp",
+          "thumb": "assets/work/showcase-noor-fashion-house-eid-offer-sm.webp",
+          "alt": "Noor Fashion House Eid Offer design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "smokybite-buy-1-get-1",
+      "category": "flyer-poster",
+      "title": "SmokyBite Buy 1 Get 1",
+      "client": "",
+      "concept": true,
+      "short": "A bold Friday offer for a burger shop, with the combo price in a red badge.",
+      "details": "Big stacked type for “Buy 1 Get 1 Free”, a flame-grilled burger and a yellow strip for the order number, so the offer reads at a glance in a busy feed.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 2,
+      "cover": "assets/work/showcase-smokybite-buy-1-get-1.webp",
+      "thumb": "assets/work/showcase-smokybite-buy-1-get-1-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-smokybite-buy-1-get-1.webp",
+          "thumb": "assets/work/showcase-smokybite-buy-1-get-1-sm.webp",
+          "alt": "SmokyBite Buy 1 Get 1 design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "skyway-travels-boarding-pass",
+      "category": "flyer-poster",
+      "title": "SkyWay Travels Boarding Pass",
+      "client": "",
+      "concept": true,
+      "short": "A travel agency ad built as a boarding pass: visas, tickets and Umrah at a glance.",
+      "details": "The services sit on a boarding pass from Dhaka to “anywhere”, over a sky that fades into sunset, with the phone number and opening hours at the bottom.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 3,
+      "cover": "assets/work/showcase-skyway-travels-boarding-pass.webp",
+      "thumb": "assets/work/showcase-skyway-travels-boarding-pass-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-skyway-travels-boarding-pass.webp",
+          "thumb": "assets/work/showcase-skyway-travels-boarding-pass-sm.webp",
+          "alt": "SkyWay Travels Boarding Pass design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "bright-path-coaching-ssc-27",
+      "category": "flyer-poster",
+      "title": "Bright Path Coaching SSC 27",
+      "client": "",
+      "concept": true,
+      "short": "An admission poster on notebook paper, with the subjects ticked off and a sticky note for limited seats.",
+      "details": "A notebook page with a checklist of subjects, a sticky note for the 25-seat batches and an admission stamp, so it feels like a student’s own page.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 4,
+      "cover": "assets/work/showcase-bright-path-coaching-ssc-27.webp",
+      "thumb": "assets/work/showcase-bright-path-coaching-ssc-27-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-bright-path-coaching-ssc-27.webp",
+          "thumb": "assets/work/showcase-bright-path-coaching-ssc-27-sm.webp",
+          "alt": "Bright Path Coaching SSC 27 design"
+        }
+      ],
+      "results": []
+    },
+    {
       "slug": "kings-kitchen",
       "category": "flyer-poster",
       "title": "King’s Kitchen",
@@ -455,7 +559,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 5,
       "cover": "assets/work/showcase-kings-kitchen.webp",
       "thumb": "assets/work/showcase-kings-kitchen.webp",
       "images": [
@@ -481,7 +585,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 2,
+      "order": 6,
       "cover": "assets/work/showcase-long-lounge.webp",
       "thumb": "assets/work/showcase-long-lounge.webp",
       "images": [
@@ -507,7 +611,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 3,
+      "order": 7,
       "cover": "assets/work/showcase-cp-five-star.webp",
       "thumb": "assets/work/showcase-cp-five-star.webp",
       "images": [
@@ -515,6 +619,52 @@
           "src": "assets/work/showcase-cp-five-star.webp",
           "thumb": "assets/work/showcase-cp-five-star.webp",
           "alt": "CP Five Star design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "brew-and-co-social-media-set",
+      "category": "social-media-design",
+      "title": "Brew & Co. Social Media Set",
+      "client": "",
+      "concept": true,
+      "short": "Four posts for a café’s page: a new drink, a happy hour, a customer review and Victory Day, all in one look.",
+      "details": "One system for every post: the same header and footer, serif headlines and a brown, orange and cream palette, so each post is clearly Brew & Co. even when the background changes.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-brew-and-co-social-media-set.webp",
+      "thumb": "assets/work/showcase-brew-and-co-social-media-set-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-brew-and-co-social-media-set.webp",
+          "thumb": "assets/work/showcase-brew-and-co-social-media-set-sm.webp",
+          "alt": "Brew & Co. social media set: all four posts"
+        },
+        {
+          "src": "assets/work/showcase-brew-and-co-social-media-set-2.webp",
+          "thumb": "assets/work/showcase-brew-and-co-social-media-set-2-sm.webp",
+          "alt": "Brew & Co. Caramel Cold Brew post"
+        },
+        {
+          "src": "assets/work/showcase-brew-and-co-social-media-set-3.webp",
+          "thumb": "assets/work/showcase-brew-and-co-social-media-set-3-sm.webp",
+          "alt": "Brew & Co. Happy Hour post"
+        },
+        {
+          "src": "assets/work/showcase-brew-and-co-social-media-set-4.webp",
+          "thumb": "assets/work/showcase-brew-and-co-social-media-set-4-sm.webp",
+          "alt": "Brew & Co. customer review post"
+        },
+        {
+          "src": "assets/work/showcase-brew-and-co-social-media-set-5.webp",
+          "thumb": "assets/work/showcase-brew-and-co-social-media-set-5-sm.webp",
+          "alt": "Brew & Co. Victory Day post"
         }
       ],
       "results": []
