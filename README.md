@@ -41,7 +41,7 @@ Use WebP for photos and artwork. About 1400–2000 px wide is enough for the sit
 
 The "Selected graphics" section on the homepage is built by `main.js` from `data/works.json`: one slider row per category (in `order`), featured works first, then newest, then `order`. "See all" opens a popup with every work of the category; a card opens its details there. Links look like `#work/<category>` and `#work/<category>/<work>`. Empty fields are not shown. If the file is missing or broken, the section hides.
 
-- Shape: `categories` (`slug`, `name`, `type` = gallery / case_study / campaign, `order`) and `works` (`slug`, `category`, `title`, `client`, `concept`, `short`, `details`, `process`, `tools`, `date` as YYYY-MM, `video`, `link`, `featured`, `order`, `cover`, `thumb`, `images`, `results`). Results show only for case_study and campaign categories.
+- Shape: `categories` (`slug`, `name`, `type` = gallery / case_study / campaign, `order`, `description` shown on its Google page; a category without works stays hidden) and `works` (`slug`, `category`, `title`, `client`, `concept`, `short`, `details`, `process`, `tools`, `date` as YYYY-MM, `video`, `link`, `featured`, `order`, `cover`, `thumb`, `images`, `results`). Results show only for case_study and campaign categories.
 - The admin's "Add a design" edits this file (add, move, edit, remove).
 - Pages for Google: `node scripts/build-work-pages.mjs` writes `work/<category>/index.html` and `work/<category>/<work>/index.html` (header and footer from `404.html`) and the work entries in `sitemap.xml`. The GitHub Actions workflow `.github/workflows/work-pages.yml` runs it on every change to `data/works.json` and commits the result. Don't edit `work/` by hand.
 

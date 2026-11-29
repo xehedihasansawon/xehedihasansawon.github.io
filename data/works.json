@@ -4,19 +4,50 @@
       "slug": "logo-branding",
       "name": "Logo & Branding",
       "type": "gallery",
-      "order": 1
+      "order": 1,
+      "description": "Logos and brand identities for businesses"
     },
     {
       "slug": "flyer-poster",
       "name": "Flyer & Poster",
       "type": "gallery",
-      "order": 2
+      "order": 2,
+      "description": "Offer, festival, event and promotional flyers"
+    },
+    {
+      "slug": "social-media-design",
+      "name": "Social Media Design",
+      "type": "gallery",
+      "order": 3,
+      "description": "Post sets that keep a page consistent"
     },
     {
       "slug": "jersey",
-      "name": "Jersey",
+      "name": "Jersey Design",
       "type": "gallery",
-      "order": 3
+      "order": 4,
+      "description": "Sports kits for teams and clubs"
+    },
+    {
+      "slug": "ui-ux-design",
+      "name": "UI/UX Design",
+      "type": "gallery",
+      "order": 5,
+      "description": "Mobile app and web interface designs"
+    },
+    {
+      "slug": "brand-management",
+      "name": "Brand Management",
+      "type": "case_study",
+      "order": 6,
+      "description": "Daily content, memes and growth for a brand page"
+    },
+    {
+      "slug": "ads-boosting",
+      "name": "Ads & Boosting",
+      "type": "campaign",
+      "order": 7,
+      "description": "Facebook and Instagram ad campaigns with results"
     }
   ],
   "works": [

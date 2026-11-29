@@ -92,12 +92,13 @@ for (const cat of [...data.categories].sort((a, b) => (Number(a.order) || 0) - (
   write(`/work/${cat.slug}/`, page({
     url: `/work/${cat.slug}/`,
     title: `${cat.name} | MD Mehedi Hasan Sawon`,
-    description: `${works.length} ${cat.name.toLowerCase()} designs by MD Mehedi Hasan Sawon, graphic designer and founder of MAAZ STUDIO.`,
+    description: `${cat.description ? cat.description + ". " : ""}${works.length} ${works.length === 1 ? "work" : "works"} by MD Mehedi Hasan Sawon, graphic designer and founder of MAAZ STUDIO.`,
     image: works[0].cover,
     body: [back("/#showcase", "Back to the portfolio"),
       '    <p class="eyebrow">Design showcase</p>',
       `    <h1 class="section-title">${esc(cat.name)}</h1>`,
-      `    <div class="work-grid">\n${works.map((w) => card(cat, w)).join("\n")}\n    </div>`].join("\n"),
+      cat.description ? `    <p class="section-lead">${esc(cat.description)}.</p>` : null,
+      `    <div class="work-grid">\n${works.map((w) => card(cat, w)).join("\n")}\n    </div>`].filter(Boolean).join("\n"),
   }));
   for (const w of works) {
     write(`/work/${cat.slug}/${w.slug}/`, page({
