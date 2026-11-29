@@ -8,18 +8,18 @@
       "description": "Logos and brand identities for businesses"
     },
     {
-      "slug": "brand-management",
-      "name": "Brand Management",
-      "type": "case_study",
-      "order": 2,
-      "description": "Daily content, memes and growth for a brand page"
-    },
-    {
       "slug": "flyer-poster",
       "name": "Flyer & Poster",
       "type": "gallery",
-      "order": 3,
+      "order": 2,
       "description": "Offer, festival, event and promotional flyers"
+    },
+    {
+      "slug": "brand-management",
+      "name": "Brand Management",
+      "type": "case_study",
+      "order": 3,
+      "description": "Daily content, memes and growth for a brand page"
     },
     {
       "slug": "social-media-design",
