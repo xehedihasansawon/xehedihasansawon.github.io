@@ -42,9 +42,7 @@ function page({ url, title, description, image, body }) {
 
 // same order as the homepage rows: featured first (by order), then newest, then order
 const worksOf = (slug) => data.works.filter((w) => w.category === slug).sort((a, b) =>
-  (b.featured === true) - (a.featured === true)
-  || (a.featured ? 0 : String(b.date || "").localeCompare(String(a.date || "")))
-  || (Number(a.order) || 0) - (Number(b.order) || 0));
+  (b.featured === true) - (a.featured === true) || (Number(a.order) || 0) - (Number(b.order) || 0));
 const showsResults = (cat) => cat.type === "case_study" || cat.type === "campaign";
 const back = (href, label) => `    <a class="case-back" href="${href}"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-left"/></svg> ${esc(label)}</a>`;
 

@@ -469,11 +469,9 @@ if (workRows) {
   const PREV = "M15 6l-6 6 6 6", NEXT = "M9 6l6 6-6 6";
   let data = null;
 
-  // featured works first (by order), then the rest, newest first
+  // featured works first, then the order set in the admin (a date only shows in the popup)
   const worksOf = (slug) => data.works.filter((w) => w.category === slug).sort((a, b) =>
-    (b.featured === true) - (a.featured === true)
-    || (a.featured ? 0 : String(b.date || "").localeCompare(String(a.date || "")))
-    || (Number(a.order) || 0) - (Number(b.order) || 0));
+    (b.featured === true) - (a.featured === true) || (Number(a.order) || 0) - (Number(b.order) || 0));
   const categoryOf = (slug) => data.categories.find((c) => c.slug === slug);
   const showsResults = (cat) => cat.type === "case_study" || cat.type === "campaign";
   const seeAll = (n) => `${t("See all")} ${num(n)} →`;

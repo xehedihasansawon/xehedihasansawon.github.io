@@ -39,7 +39,7 @@ Use WebP for photos and artwork. About 1400–2000 px wide is enough for the sit
 
 ## Work section (data/works.json)
 
-The "Selected graphics" section on the homepage is built by `main.js` from `data/works.json`: one slider row per category (in `order`), featured works first, then newest, then `order`. "See all" opens a popup with every work of the category; a card opens its details there. Links look like `#work/<category>` and `#work/<category>/<work>`. Empty fields are not shown. If the file is missing or broken, the section hides.
+The "Selected graphics" section on the homepage is built by `main.js` from `data/works.json`: one slider row per category (in `order`), featured works first, then `order` (the admin’s ↑ ↓; a `date` only shows in the popup). "See all" opens a popup with every work of the category; a card opens its details there. Links look like `#work/<category>` and `#work/<category>/<work>`. Empty fields are not shown. If the file is missing or broken, the section hides.
 
 - Shape: `categories` (`slug`, `name`, `type` = gallery / case_study / campaign, `order`, `description` shown on its Google page; a category without works stays hidden) and `works` (`slug`, `category`, `title`, `client`, `concept`, `short`, `details`, `process`, `tools`, `date` as YYYY-MM, `video`, `link`, `featured`, `order`, `cover`, `thumb`, `images`, `results`). Results show only for case_study and campaign categories.
 - The admin's "Add a design" edits this file (add, move, edit, remove).
