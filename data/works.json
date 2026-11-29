@@ -15,18 +15,18 @@
       "description": "Offer, festival, event and promotional flyers"
     },
     {
-      "slug": "social-media-design",
-      "name": "Social Media Design",
-      "type": "gallery",
-      "order": 3,
-      "description": "Post sets that keep a page consistent"
-    },
-    {
       "slug": "brand-management",
       "name": "Brand Management",
       "type": "case_study",
-      "order": 4,
+      "order": 3,
       "description": "Daily content, memes and growth for a brand page"
+    },
+    {
+      "slug": "social-media-design",
+      "name": "Social Media Design",
+      "type": "gallery",
+      "order": 4,
+      "description": "Post sets that keep a page consistent"
     },
     {
       "slug": "jersey",
