@@ -960,6 +960,32 @@
         }
       ],
       "results": []
+    },
+    {
+      "slug": "nanis-pitha-winter-season",
+      "category": "brand-management",
+      "title": "Nani’s Pitha · Winter Season",
+      "client": "",
+      "concept": true,
+      "short": "A launch post announcing the pitha season, with a hand-drawn plate on a banana leaf.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-nanis-pitha-winter-season.webp",
+      "thumb": "assets/work/showcase-nanis-pitha-winter-season-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-nanis-pitha-winter-season.webp",
+          "thumb": "assets/work/showcase-nanis-pitha-winter-season-sm.webp",
+          "alt": "Nani’s Pitha · Winter Season design"
+        }
+      ],
+      "results": []
     }
   ]
 }
