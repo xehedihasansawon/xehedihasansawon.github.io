@@ -416,32 +416,6 @@
       "results": []
     },
     {
-      "slug": "sports-kit",
-      "category": "jersey",
-      "title": "Custom Sports Kit",
-      "client": "",
-      "concept": true,
-      "short": "A football kit concept with clear team identity, strong contrast and a front-and-back presentation.",
-      "details": "",
-      "process": "",
-      "tools": [],
-      "date": "",
-      "video": "",
-      "link": "",
-      "featured": false,
-      "order": 7,
-      "cover": "assets/work/showcase-sports-kit.webp",
-      "thumb": "assets/work/showcase-sports-kit.webp",
-      "images": [
-        {
-          "src": "assets/work/showcase-sports-kit.webp",
-          "thumb": "assets/work/showcase-sports-kit.webp",
-          "alt": "Custom Sports Kit design"
-        }
-      ],
-      "results": []
-    },
-    {
       "slug": "noor-fashion-house-eid-offer",
       "category": "flyer-poster",
       "title": "Noor Fashion House Eid Offer",
