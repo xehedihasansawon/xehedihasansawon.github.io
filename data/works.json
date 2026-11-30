@@ -856,6 +856,32 @@
         }
       ],
       "results": []
+    },
+    {
+      "slug": "brew-theory-new-drink",
+      "category": "social-media-design",
+      "title": "Brew Theory · New Drink",
+      "client": "",
+      "concept": true,
+      "short": "A product launch post for a café's new salted caramel cold brew.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-brew-theory-new-drink.webp",
+      "thumb": "assets/work/showcase-brew-theory-new-drink-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-brew-theory-new-drink.webp",
+          "thumb": "assets/work/showcase-brew-theory-new-drink-sm.webp",
+          "alt": "Brew Theory · New Drink design"
+        }
+      ],
+      "results": []
     }
   ]
 }
