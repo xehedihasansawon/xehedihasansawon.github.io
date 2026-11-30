@@ -975,7 +975,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 3,
+      "order": 4,
       "cover": "assets/work/showcase-nanis-pitha-winter-season.webp",
       "thumb": "assets/work/showcase-nanis-pitha-winter-season-sm.webp",
       "images": [
@@ -1001,7 +1001,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 2,
+      "order": 3,
       "cover": "assets/work/showcase-nanis-pitha-weekly-menu.webp",
       "thumb": "assets/work/showcase-nanis-pitha-weekly-menu-sm.webp",
       "images": [
@@ -1027,7 +1027,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-nanis-pitha-customer-review.webp",
       "thumb": "assets/work/showcase-nanis-pitha-customer-review-sm.webp",
       "images": [
@@ -1035,6 +1035,32 @@
           "src": "assets/work/showcase-nanis-pitha-customer-review.webp",
           "thumb": "assets/work/showcase-nanis-pitha-customer-review-sm.webp",
           "alt": "Nani’s Pitha · Customer Review design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "nanis-pitha-winter-meme",
+      "category": "brand-management",
+      "title": "Nani’s Pitha · Winter Meme",
+      "client": "",
+      "concept": true,
+      "short": "A two-panel “diet vs bhapa pitha” meme that gets followers to tag their friends.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-nanis-pitha-winter-meme.webp",
+      "thumb": "assets/work/showcase-nanis-pitha-winter-meme-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-nanis-pitha-winter-meme.webp",
+          "thumb": "assets/work/showcase-nanis-pitha-winter-meme-sm.webp",
+          "alt": "Nani’s Pitha · Winter Meme design"
         }
       ],
       "results": []
