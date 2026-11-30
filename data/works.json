@@ -871,7 +871,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 3,
+      "order": 4,
       "cover": "assets/work/showcase-brew-theory-new-drink.webp",
       "thumb": "assets/work/showcase-brew-theory-new-drink-sm.webp",
       "images": [
@@ -897,7 +897,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 2,
+      "order": 3,
       "cover": "assets/work/showcase-ironcore-30-day-challenge.webp",
       "thumb": "assets/work/showcase-ironcore-30-day-challenge-sm.webp",
       "images": [
@@ -923,7 +923,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-glow-co-winter-routine.webp",
       "thumb": "assets/work/showcase-glow-co-winter-routine-sm.webp",
       "images": [
@@ -931,6 +931,32 @@
           "src": "assets/work/showcase-glow-co-winter-routine.webp",
           "thumb": "assets/work/showcase-glow-co-winter-routine-sm.webp",
           "alt": "Glow & Co. · Winter Routine design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "deshi-threads-victory-day",
+      "category": "social-media-design",
+      "title": "Deshi Threads · Victory Day",
+      "client": "",
+      "concept": true,
+      "short": "A 16 December greeting post for a clothing brand, in the colours of the flag.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-deshi-threads-victory-day.webp",
+      "thumb": "assets/work/showcase-deshi-threads-victory-day-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-deshi-threads-victory-day.webp",
+          "thumb": "assets/work/showcase-deshi-threads-victory-day-sm.webp",
+          "alt": "Deshi Threads · Victory Day design"
         }
       ],
       "results": []
