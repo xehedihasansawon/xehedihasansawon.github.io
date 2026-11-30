@@ -1105,7 +1105,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-rangtori-winter-shawl-ad.webp",
       "thumb": "assets/work/showcase-rangtori-winter-shawl-ad-sm.webp",
       "images": [
@@ -1113,6 +1113,32 @@
           "src": "assets/work/showcase-rangtori-winter-shawl-ad.webp",
           "thumb": "assets/work/showcase-rangtori-winter-shawl-ad-sm.webp",
           "alt": "Rangtori · Winter Shawl Ad design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "gadgetghor-earbuds-ad",
+      "category": "ads-boosting",
+      "title": "GadgetGhor · Earbuds Ad",
+      "client": "",
+      "concept": true,
+      "short": "A sales ad for wireless earbuds with a clear price drop, three key benefits and a message-to-order button.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-gadgetghor-earbuds-ad.webp",
+      "thumb": "assets/work/showcase-gadgetghor-earbuds-ad-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-gadgetghor-earbuds-ad.webp",
+          "thumb": "assets/work/showcase-gadgetghor-earbuds-ad-sm.webp",
+          "alt": "GadgetGhor · Earbuds Ad design"
         }
       ],
       "results": []
