@@ -871,7 +871,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-brew-theory-new-drink.webp",
       "thumb": "assets/work/showcase-brew-theory-new-drink-sm.webp",
       "images": [
@@ -879,6 +879,32 @@
           "src": "assets/work/showcase-brew-theory-new-drink.webp",
           "thumb": "assets/work/showcase-brew-theory-new-drink-sm.webp",
           "alt": "Brew Theory · New Drink design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "ironcore-30-day-challenge",
+      "category": "social-media-design",
+      "title": "IronCore · 30-Day Challenge",
+      "client": "",
+      "concept": true,
+      "short": "An engagement post that asks followers to comment and join a gym challenge.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-ironcore-30-day-challenge.webp",
+      "thumb": "assets/work/showcase-ironcore-30-day-challenge-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-ironcore-30-day-challenge.webp",
+          "thumb": "assets/work/showcase-ironcore-30-day-challenge-sm.webp",
+          "alt": "IronCore · 30-Day Challenge design"
         }
       ],
       "results": []
