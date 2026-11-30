@@ -975,7 +975,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-nanis-pitha-winter-season.webp",
       "thumb": "assets/work/showcase-nanis-pitha-winter-season-sm.webp",
       "images": [
@@ -983,6 +983,32 @@
           "src": "assets/work/showcase-nanis-pitha-winter-season.webp",
           "thumb": "assets/work/showcase-nanis-pitha-winter-season-sm.webp",
           "alt": "Nani’s Pitha · Winter Season design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "nanis-pitha-weekly-menu",
+      "category": "brand-management",
+      "title": "Nani’s Pitha · Weekly Menu",
+      "client": "",
+      "concept": true,
+      "short": "This week’s pitha and prices on a taped kraft-paper menu card.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-nanis-pitha-weekly-menu.webp",
+      "thumb": "assets/work/showcase-nanis-pitha-weekly-menu-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-nanis-pitha-weekly-menu.webp",
+          "thumb": "assets/work/showcase-nanis-pitha-weekly-menu-sm.webp",
+          "alt": "Nani’s Pitha · Weekly Menu design"
         }
       ],
       "results": []
