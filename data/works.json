@@ -598,52 +598,6 @@
       "results": []
     },
     {
-      "slug": "brew-and-co-social-media-set",
-      "category": "social-media-design",
-      "title": "Brew & Co. Social Media Set",
-      "client": "",
-      "concept": true,
-      "short": "Four posts for a café’s page: a new drink, a happy hour, a customer review and Victory Day, all in one look.",
-      "details": "One system for every post: the same header and footer, serif headlines and a brown, orange and cream palette, so each post is clearly Brew & Co. even when the background changes.",
-      "process": "",
-      "tools": [],
-      "date": "",
-      "video": "",
-      "link": "",
-      "featured": false,
-      "order": 1,
-      "cover": "assets/work/showcase-brew-and-co-social-media-set.webp",
-      "thumb": "assets/work/showcase-brew-and-co-social-media-set-sm.webp",
-      "images": [
-        {
-          "src": "assets/work/showcase-brew-and-co-social-media-set.webp",
-          "thumb": "assets/work/showcase-brew-and-co-social-media-set-sm.webp",
-          "alt": "Brew & Co. social media set: all four posts"
-        },
-        {
-          "src": "assets/work/showcase-brew-and-co-social-media-set-2.webp",
-          "thumb": "assets/work/showcase-brew-and-co-social-media-set-2-sm.webp",
-          "alt": "Brew & Co. Caramel Cold Brew post"
-        },
-        {
-          "src": "assets/work/showcase-brew-and-co-social-media-set-3.webp",
-          "thumb": "assets/work/showcase-brew-and-co-social-media-set-3-sm.webp",
-          "alt": "Brew & Co. Happy Hour post"
-        },
-        {
-          "src": "assets/work/showcase-brew-and-co-social-media-set-4.webp",
-          "thumb": "assets/work/showcase-brew-and-co-social-media-set-4-sm.webp",
-          "alt": "Brew & Co. customer review post"
-        },
-        {
-          "src": "assets/work/showcase-brew-and-co-social-media-set-5.webp",
-          "thumb": "assets/work/showcase-brew-and-co-social-media-set-5-sm.webp",
-          "alt": "Brew & Co. Victory Day post"
-        }
-      ],
-      "results": []
-    },
-    {
       "slug": "poisa-finance-app",
       "category": "ui-ux-design",
       "title": "Poisa Finance App",
