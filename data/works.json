@@ -1105,7 +1105,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 2,
+      "order": 3,
       "cover": "assets/work/showcase-rangtori-winter-shawl-ad.webp",
       "thumb": "assets/work/showcase-rangtori-winter-shawl-ad-sm.webp",
       "images": [
@@ -1131,7 +1131,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-gadgetghor-earbuds-ad.webp",
       "thumb": "assets/work/showcase-gadgetghor-earbuds-ad-sm.webp",
       "images": [
@@ -1139,6 +1139,32 @@
           "src": "assets/work/showcase-gadgetghor-earbuds-ad.webp",
           "thumb": "assets/work/showcase-gadgetghor-earbuds-ad-sm.webp",
           "alt": "GadgetGhor · Earbuds Ad design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "smilecare-dental-free-check-up-ad",
+      "category": "ads-boosting",
+      "title": "SmileCare Dental · Free Check-up Ad",
+      "client": "",
+      "concept": true,
+      "short": "A booking ad for a dental clinic in Tangail, built around a free check-up offer.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-smilecare-dental-free-check-up-ad.webp",
+      "thumb": "assets/work/showcase-smilecare-dental-free-check-up-ad-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-smilecare-dental-free-check-up-ad.webp",
+          "thumb": "assets/work/showcase-smilecare-dental-free-check-up-ad-sm.webp",
+          "alt": "SmileCare Dental · Free Check-up Ad design"
         }
       ],
       "results": []
