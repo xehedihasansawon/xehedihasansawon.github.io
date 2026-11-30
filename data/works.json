@@ -1090,6 +1090,32 @@
         }
       ],
       "results": []
+    },
+    {
+      "slug": "rangtori-winter-shawl-ad",
+      "category": "ads-boosting",
+      "title": "Rangtori · Winter Shawl Ad",
+      "client": "",
+      "concept": true,
+      "short": "A boost-ready ad for an online shawl shop: 30% off, cash on delivery and a WhatsApp order button.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-rangtori-winter-shawl-ad.webp",
+      "thumb": "assets/work/showcase-rangtori-winter-shawl-ad-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-rangtori-winter-shawl-ad.webp",
+          "thumb": "assets/work/showcase-rangtori-winter-shawl-ad-sm.webp",
+          "alt": "Rangtori · Winter Shawl Ad design"
+        }
+      ],
+      "results": []
     }
   ]
 }
