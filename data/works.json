@@ -871,7 +871,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 2,
+      "order": 3,
       "cover": "assets/work/showcase-brew-theory-new-drink.webp",
       "thumb": "assets/work/showcase-brew-theory-new-drink-sm.webp",
       "images": [
@@ -897,7 +897,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 2,
       "cover": "assets/work/showcase-ironcore-30-day-challenge.webp",
       "thumb": "assets/work/showcase-ironcore-30-day-challenge-sm.webp",
       "images": [
@@ -905,6 +905,32 @@
           "src": "assets/work/showcase-ironcore-30-day-challenge.webp",
           "thumb": "assets/work/showcase-ironcore-30-day-challenge-sm.webp",
           "alt": "IronCore · 30-Day Challenge design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "glow-co-winter-routine",
+      "category": "social-media-design",
+      "title": "Glow & Co. · Winter Routine",
+      "client": "",
+      "concept": true,
+      "short": "The first slide of a skincare carousel: a winter routine in three steps.",
+      "details": "",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-glow-co-winter-routine.webp",
+      "thumb": "assets/work/showcase-glow-co-winter-routine-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-glow-co-winter-routine.webp",
+          "thumb": "assets/work/showcase-glow-co-winter-routine-sm.webp",
+          "alt": "Glow & Co. · Winter Routine design"
         }
       ],
       "results": []
