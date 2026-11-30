@@ -429,7 +429,7 @@
       "video": "",
       "link": "",
       "featured": false,
-      "order": 1,
+      "order": 7,
       "cover": "assets/work/showcase-sports-kit.webp",
       "thumb": "assets/work/showcase-sports-kit.webp",
       "images": [
@@ -769,6 +769,162 @@
           "src": "assets/work/showcase-maaz-erp-mobile-app.webp",
           "thumb": "assets/work/showcase-maaz-erp-mobile-app-sm.webp",
           "alt": "MAAZ ERP Mobile App design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "ssfc-long-sleeve-kit-mamun-motors",
+      "category": "jersey",
+      "title": "SSFC Long-Sleeve Kit · Mamun Motors",
+      "client": "SSFC",
+      "concept": false,
+      "short": "A long-sleeve SSFC team kit in navy and black, with M/S Mamun Motors as the chest sponsor.",
+      "details": "Front and back mockup: sharp shard shapes, the team, school, tournament and sponsor badges on the chest and sleeves, and a clear name and number on the back.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 1,
+      "cover": "assets/work/showcase-ssfc-long-sleeve-kit-mamun-motors.webp",
+      "thumb": "assets/work/showcase-ssfc-long-sleeve-kit-mamun-motors-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-ssfc-long-sleeve-kit-mamun-motors.webp",
+          "thumb": "assets/work/showcase-ssfc-long-sleeve-kit-mamun-motors-sm.webp",
+          "alt": "SSFC Long-Sleeve Kit · Mamun Motors design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "ssfc-management-polo",
+      "category": "jersey",
+      "title": "SSFC Management Polo",
+      "client": "SSFC",
+      "concept": false,
+      "short": "A management polo for SSFC officials: black and grey with bold folded shapes.",
+      "details": "MANAGEMENT across the chest so officials stand out on match day, the SSFC and Shaheen School badges on the front, and the name with SSFC on the back.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 2,
+      "cover": "assets/work/showcase-ssfc-management-polo.webp",
+      "thumb": "assets/work/showcase-ssfc-management-polo-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-ssfc-management-polo.webp",
+          "thumb": "assets/work/showcase-ssfc-management-polo-sm.webp",
+          "alt": "SSFC Management Polo design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "biporjoy-18-away-kit",
+      "category": "jersey",
+      "title": "Biporjoy 18 Away Kit",
+      "client": "Biporjoy 18",
+      "concept": false,
+      "short": "Biporjoy 18’s away kit: teal with white stripes over a city-map pattern, and the SSFC champions badge.",
+      "details": "Front and back mockup: the team’s gold logo, the SSFC Season 2 champions badge and the school badge on the chest, BIPORJOY 18 on the back and a Free Palestine flag at the neck.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 3,
+      "cover": "assets/work/showcase-biporjoy-18-away-kit.webp",
+      "thumb": "assets/work/showcase-biporjoy-18-away-kit-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-biporjoy-18-away-kit.webp",
+          "thumb": "assets/work/showcase-biporjoy-18-away-kit-sm.webp",
+          "alt": "Biporjoy 18 Away Kit design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "biporjoy-18-home-kit",
+      "category": "jersey",
+      "title": "Biporjoy 18 Home Kit",
+      "client": "Biporjoy 18",
+      "concept": false,
+      "short": "Biporjoy 18’s home kit: white with fine teal lines and dark teal sides.",
+      "details": "The same badges as the away kit, with the name and number in dark teal on the back and a Free Palestine flag at the neck.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 4,
+      "cover": "assets/work/showcase-biporjoy-18-home-kit.webp",
+      "thumb": "assets/work/showcase-biporjoy-18-home-kit-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-biporjoy-18-home-kit.webp",
+          "thumb": "assets/work/showcase-biporjoy-18-home-kit-sm.webp",
+          "alt": "Biporjoy 18 Home Kit design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "biporjoy-18-2026-striped-kit",
+      "category": "jersey",
+      "title": "Biporjoy 18 2026 Striped Kit",
+      "client": "Biporjoy 18",
+      "concept": false,
+      "short": "Biporjoy 18’s 2026 striped kit: teal and white hoops with gold stripes on the shoulders.",
+      "details": "Classic hoops with the team logo and school badge in front, gold SSFC lettering on the sleeves and the name and number on a teal band at the back.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 5,
+      "cover": "assets/work/showcase-biporjoy-18-2026-striped-kit.webp",
+      "thumb": "assets/work/showcase-biporjoy-18-2026-striped-kit-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-biporjoy-18-2026-striped-kit.webp",
+          "thumb": "assets/work/showcase-biporjoy-18-2026-striped-kit-sm.webp",
+          "alt": "Biporjoy 18 2026 Striped Kit design"
+        }
+      ],
+      "results": []
+    },
+    {
+      "slug": "biporjoy-18-2026-official-kit",
+      "category": "jersey",
+      "title": "Biporjoy 18 2026 Official Kit",
+      "client": "Biporjoy 18",
+      "concept": false,
+      "short": "Biporjoy 18’s 2026 official kit: a white front, a teal back and a gold yoke.",
+      "details": "Teal sleeves frame the white chest with the team and school badges; the back is teal with thin pinstripes, a gold yoke and the name and number in white.",
+      "process": "",
+      "tools": [],
+      "date": "",
+      "video": "",
+      "link": "",
+      "featured": false,
+      "order": 6,
+      "cover": "assets/work/showcase-biporjoy-18-2026-official-kit.webp",
+      "thumb": "assets/work/showcase-biporjoy-18-2026-official-kit-sm.webp",
+      "images": [
+        {
+          "src": "assets/work/showcase-biporjoy-18-2026-official-kit.webp",
+          "thumb": "assets/work/showcase-biporjoy-18-2026-official-kit-sm.webp",
+          "alt": "Biporjoy 18 2026 Official Kit design"
         }
       ],
       "results": []
