@@ -105,7 +105,7 @@ const currentTheme = () => (root.dataset.theme === "light" ? "light" : "dark");
 const applyTheme = (theme, remember = false) => {
   if (theme === "light") root.dataset.theme = "light";
   else delete root.dataset.theme;
-  themeMeta?.setAttribute("content", theme === "light" ? "#f3f7f4" : "#041718");
+  themeMeta?.setAttribute("content", theme === "light" ? "#e6e8ec" : "#1d1f22");
   themeButton?.setAttribute("aria-label", t(theme === "light" ? "Switch to dark mode" : "Switch to light mode"));
   if (remember) store.set("theme", theme);
 };
@@ -536,8 +536,10 @@ if (workRows) {
       // the arrows follow the real scroll position (clicks, trackpad, keyboard, resize)
       const update = () => {
         const max = track.scrollWidth - track.clientWidth;
-        prev.classList.toggle("is-shown", track.scrollLeft > 2);
-        next.classList.toggle("is-shown", track.scrollLeft < max - 2);
+        const back = track.scrollLeft > 2, more = track.scrollLeft < max - 2;
+        prev.classList.toggle("is-shown", back);
+        next.classList.toggle("is-shown", more);
+        prev.disabled = !back; next.disabled = !more;
       };
       let queued = false;
       track.addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; update(); }); } }, { passive: true });
